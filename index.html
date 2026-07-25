@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basics of Web Development - Task 1 featuring HTML structure, CSS styling, and JavaScript interactivity.">
+  <title>Basics of Web Development | Task 1</title>
+
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="main-header">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="brand-logo">
+        <span class="logo-icon">&lt;/&gt;</span> ApexPlanet <span class="logo-badge">Task 1</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#html-section" class="nav-link">HTML Elements</a>
+        <a href="#css-section" class="nav-link">CSS Styling</a>
+        <a href="#js-section" class="nav-link">JS Interactivity</a>
+        <a href="#resources" class="nav-link">Resources</a>
+      </nav>
+      <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-tag">Timeline: 9 Days • Task 1</span>
+          <h1 class="hero-title">Basics of Web Development</h1>
+          <p class="hero-description">
+            Explore the core pillars of the web. Learn and apply foundational HTML elements, responsive CSS styling, and dynamic JavaScript interactivity.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="heroAlertBtn">
+              ⚡ Trigger JS Alert
+            </button>
+            <a href="#html-section" class="btn btn-secondary" id="exploreLink">
+              Explore Guide &rarr;
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="hero.png" alt="Web Development Illustration showing HTML CSS JS graphics" class="hero-img" id="mainHeroImg">
+          <div class="floating-badge badge-1">HTML5</div>
+          <div class="floating-badge badge-2">CSS3</div>
+          <div class="floating-badge badge-3">JS ES6+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 1: HTML Section -->
+    <section class="section html-section" id="html-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Step 1</span>
+          <h2 class="section-title">Create a Simple Webpage Using HTML</h2>
+          <p class="section-subtitle">Understanding basic HTML elements, structure, headings, paragraphs, images, and links.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card glass-card">
+            <h3>Structure & Semantic Tags</h3>
+            <p>
+              HTML (HyperText Markup Language) forms the structural backbone of every modern web page. It uses tags to organize headings, paragraphs, images, links, and layout containers.
+            </p>
+            
+            <div class="elements-preview">
+              <div class="preview-item">
+                <span class="tag-name">&lt;h1&gt; to &lt;h6&gt;</span>
+                <p>Heading hierarchy for structured document outline.</p>
+              </div>
+              <div class="preview-item">
+                <span class="tag-name">&lt;p&gt;</span>
+                <p>Paragraph element used for block body text and descriptive content.</p>
+              </div>
+              <div class="preview-item">
+                <span class="tag-name">&lt;a&gt;</span>
+                <p>Hyperlinks connecting web pages. Example: <a href="https://developer.mozilla.org" target="_blank" rel="noopener" class="inline-link" id="mdnLink">Visit MDN Web Docs &nearr;</a></p>
+              </div>
+              <div class="preview-item">
+                <span class="tag-name">&lt;img&gt;</span>
+                <p>Embeds graphical assets with alternative text for accessibility.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card glass-card image-card">
+            <h3>Visual Asset Preview</h3>
+            <img src="code_workspace.png" alt="Futuristic code workspace graphics" class="feature-img" id="workspaceImg">
+            <p class="caption">Figure 1.1: Modern developer environment with visual code syntax and styling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 2: CSS Section -->
+    <section class="section css-section" id="css-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Step 2</span>
+          <h2 class="section-title">Style the Webpage Using CSS</h2>
+          <p class="section-subtitle">Applying modern typography, HSL color tokens, spacing, hover effects, and flexbox/grid layouts.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card glass-card css-feature-card">
+            <div class="card-icon">🎨</div>
+            <h3>Colors & Gradients</h3>
+            <p>Vibrant gradients and HSL color variables ensure consistent contrast and dark/light theme adaptability.</p>
+            <div class="color-swatches">
+              <span class="swatch swatch-1" title="Primary Accent"></span>
+              <span class="swatch swatch-2" title="Secondary Accent"></span>
+              <span class="swatch swatch-3" title="Emerald Highlight"></span>
+              <span class="swatch swatch-4" title="Dark Background"></span>
+            </div>
+          </div>
+
+          <div class="card glass-card css-feature-card">
+            <div class="card-icon">✍️</div>
+            <h3>Modern Typography</h3>
+            <p>Google Fonts ('Outfit' for bold display headers, 'Inter' for crisp body copy) enhance visual readability.</p>
+            <div class="font-demo">
+              <span class="font-display">Outfit Display Font</span>
+              <span class="font-body">Inter Body Paragraph Text</span>
+            </div>
+          </div>
+
+          <div class="card glass-card css-feature-card">
+            <div class="card-icon">📐</div>
+            <h3>Flexible Layouts</h3>
+            <p>Responsive Grid and Flexbox containers effortlessly scale from mobile screens to high-resolution desktop displays.</p>
+            <div class="layout-demo-box">
+              <span>Box 1</span>
+              <span>Box 2</span>
+              <span>Box 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 3: JS Interactivity Section -->
+    <section class="section js-section" id="js-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Step 3</span>
+          <h2 class="section-title">Add Basic JavaScript for Interactivity</h2>
+          <p class="section-subtitle">Implementing dynamic events, trigger buttons, modal alerts, and interactive DOM updates.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <!-- Primary Task Requirement: Alert Button -->
+          <div class="card glass-card interactive-card">
+            <h3>Interactive Alert Action</h3>
+            <p>Click the buttons below to execute JavaScript event handlers that trigger native or modern custom popup alerts.</p>
+            
+            <div class="btn-group">
+              <button class="btn btn-primary" id="nativeAlertBtn">
+                🔔 Trigger Standard Alert
+              </button>
+              <button class="btn btn-glass" id="customAlertBtn">
+                ✨ Trigger Glass Modal Alert
+              </button>
+            </div>
+            <div class="alert-status-box" id="alertStatus">
+              Status: Ready. Waiting for user interaction...
+            </div>
+          </div>
+
+          <!-- Additional Interactive Component -->
+          <div class="card glass-card interactive-card">
+            <h3>Live Interactive Playground</h3>
+            <p>Type your name below to see instant JavaScript state rendering and live updates.</p>
+            
+            <div class="input-group">
+              <label for="userNameInput">Enter Your Name:</label>
+              <input type="text" id="userNameInput" placeholder="e.g. Developer..." class="form-input">
+            </div>
+            
+            <div class="greeting-box" id="greetingOutput">
+              Hello, guest! Welcome to Task 1 Web Development.
+            </div>
+
+            <div class="counter-control">
+              <span>Interaction Counter:</span>
+              <button class="btn-counter" id="decrementBtn">-</button>
+              <span class="counter-value" id="counterValue">0</span>
+              <button class="btn-counter" id="incrementBtn">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="section resources-section" id="resources">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Useful Learning Resources</h2>
+          <p class="section-subtitle">Links to expand your knowledge in HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="resources-grid">
+          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener" class="resource-card" id="resourceHtml">
+            <span class="res-icon">📄</span>
+            <h4>MDN HTML Documentation</h4>
+            <p>Comprehensive guide to semantic elements and web markup standards.</p>
+          </a>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener" class="resource-card" id="resourceCss">
+            <span class="res-icon">🎨</span>
+            <h4>MDN CSS Documentation</h4>
+            <p>Master layout techniques, animations, variables, and styling.</p>
+          </a>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener" class="resource-card" id="resourceJs">
+            <span class="res-icon">⚡</span>
+            <h4>MDN JavaScript Guide</h4>
+            <p>Learn core programming logic, events, DOM manipulation, and async functions.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Alert Modal -->
+  <div class="modal-overlay" id="customModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="modal-icon">🎉</span>
+        <h3>JavaScript Alert Event!</h3>
+      </div>
+      <p class="modal-body" id="modalMessage">
+        You successfully triggered a JavaScript event! This demonstrates dynamic interactivity on the webpage.
+      </p>
+      <div class="modal-footer">
+        <button class="btn btn-primary" id="closeModalBtn">Got it!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 ApexPlanet Web Development Course. Task 1 - Basics of Web Development.</p>
+      <div class="footer-links">
+        <a href="#hero" class="footer-link">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
